@@ -159,7 +159,7 @@ jobs:
 
       - name: Remove security/run label
         if: needs.context.outputs.should_remove_run_label == 'true'
-        uses: mondeja/remove-labels-gh-action@v2
+        uses: mondeja/remove-labels-gh-action@v3
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           labels: security/run
